@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arxitektura Studiyasi</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Yuqori menyu (Navbar) -->
+  <header class="navbar" id="navbar">
+    <a href="#" class="logo">Archo<span></span></a>
+    <nav class="nav-links">
+      <a href="#projects">Loyihalar</a>
+      <a href="#about">Yondashuv</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+  </header>
+
+  <!-- 1-bo'lim: Full-screen Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">Arxitektura va Dizayn</span>
+      <h1>Tabiat shakllaridan<br>ilhomlangan arxitektura</h1>
+      <p>Parametrik, biomorfik va zamonaviy bino loyihalari — g‘oyadan qurilishgacha.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-liquid btn-primary">Loyihalarni ko‘rish</a>
+        <a href="#contact" class="btn-liquid btn-glass">Bog‘lanish</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2-bo'lim: Loyihalar (4 ta kartochka, yangi varaqada ochiladi) -->
+  <section id="projects" class="section projects">
+    <div class="section-header">
+      <span class="section-label">Portfolio</span>
+      <h2>Tanlangan loyihalar</h2>
+    </div>
+
+    <div class="project-grid">
+      <a class="project-card" href="project.html?id=pavilion" target="_blank" rel="noopener noreferrer">
+        <div class="project-img">
+          <img src="Biomorfik Pavilyon.jpeg" alt="Biomorfik pavilyon">
+        </div>
+        <div class="project-info">
+          <h3>Biomorfik Pavilyon</h3>
+          <span>2026 — Konsept</span>
+        </div>
+      </a>
+
+      <a class="project-card" href="project.html?id=villa" target="_blank" rel="noopener noreferrer">
+        <div class="project-img">
+          <img src="Minimalistik Villa.jpeg" alt="Minimalistik villa">
+        </div>
+        <div class="project-info">
+          <h3>Minimalistik Villa</h3>
+          <span>2026 — Loyiha</span>
+        </div>
+      </a>
+
+      <a class="project-card" href="project.html?id=museum" target="_blank" rel="noopener noreferrer">
+        <div class="project-img">
+          <img src="muzey.jpeg" alt="Sokin San’at Muzeyi">
+        </div>
+        <div class="project-info">
+          <h3>Sokin San’at Muzeyi</h3>
+          <span>2026 — Konsept</span>
+        </div>
+      </a>
+
+      <a class="project-card" href="project.html?id=library" target="_blank" rel="noopener noreferrer">
+        <div class="project-img">
+          <img src="kutubxona.jpeg" alt="Tog‘ Kutubxonasi">
+        </div>
+        <div class="project-info">
+          <h3>Tog‘ Kutubxonasi</h3>
+          <span>2026 — Loyiha</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 3-bo'lim: Yondashuv -->
+  <section id="about" class="section about">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="section-label">Yondashuv</span>
+        <h2>Har bir shakl — maqsad va muhit uyg‘unligi</h2>
+        <p>
+          Biz oddiy quti binolar emas, balki tabiat qonuniyatlari va zamonaviy texnologiyalarga asoslangan
+          qulay, yorug‘ va uzoq yil xizmat qiladigan makonlarni yaratamiz.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <strong>10+</strong>
+          <span>Yillik tajriba</span>
+        </div>
+        <div class="stat">
+          <strong>40+</strong>
+          <span>Bajarilgan loyihalar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-bo'lim: Footer (Glass + Ijtimoiy tugmalar + Brif) -->
+  <footer id="contact" class="footer footer-glass">
+    <div class="footer-bg" aria-hidden="true"></div>
+
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="section-label">Bog‘lanish</span>
+        <h2>Shakl tug‘ildimi?<br>Keling, chizamiz.</h2>
+        <p class="footer-sub">
+          Pavilyon, villa yoki parametrik konsepsiya bo‘yicha qisqa brif qoldiring — 1 ish kunida javob beramiz.
+        </p>
+
+        <div class="footer-actions">
+          <button type="button" class="btn-liquid btn-glass" id="copyEmailBtn" data-email="archo@gmail.com">
+             Archo.com
+          </button>
+
+          <a href="https://t.me/Kurbonov_711" target="_blank" rel="noopener noreferrer" class="footer-link-pill" data-link="telegram">
+            Telegram
+          </a>
+
+          <a href="https://github.com/kavakzbori-design" target="_blank" rel="noopener noreferrer" class="footer-link-pill" data-link="github">
+            GitHub
+          </a>
+
+          <a href="https://instagram.com/Kurbonov_711" target="_blank" rel="noopener noreferrer" class="footer-link-pill" data-link="instagram">
+            Instagram
+          </a>
+
+          <a href="tel:+998901234567" class="footer-link-pill" data-link="phone">
+            Telefon
+          </a>
+        </div>
+        <span class="copy-toast" id="copyToast" role="status" aria-live="polite"></span>
+      </div>
+
+      <form class="contact-form glass-card" id="contactForm">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Ismingiz" required>
+          <input type="tel" name="phone" placeholder="Telefon yoki @username" required>
+        </div>
+        <select name="projectType">
+          <option value="Pavilyon">Biomorfik pavilyon</option>
+          <option value="Villa">Minimalistik villa</option>
+          <option value="Muzey">Sokin San’at Muzeyi</option>
+          <option value="Kutubxona">Tog‘ Kutubxonasi</option>
+        </select>
+        <textarea name="message" rows="3" placeholder="Maydon, joylashuv va qisqa g‘oya..."></textarea>
+        <button type="submit" class="btn-liquid btn-primary">Brif yuborish</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">© 2026 STUDIO. Barcha huquqlar himoyalangan.</p>
+      <div class="footer-nav">
+        <a href="#projects">Loyihalar</a>
+        <a href="#about">Yondashuv</a>
+        <a href="#navbar">Tepaga ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
